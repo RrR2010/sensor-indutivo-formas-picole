@@ -5,7 +5,7 @@ Este repositório reúne simuladores didáticos 3D e os artefatos necessários p
 ## Estrutura
 
 - `projetos/`: um diretório por simulador, contendo aplicação, modelos, referências e ferramentas próprias.
-- `docs/`: princípios transversais de produto, interface e linguagem visual.
+- `docs/`: [arquitetura e fluxo de implementação](docs/arquitetura-base.md), [manual de investigação](docs/manual-de-investigacao.md) e princípios transversais de interface e linguagem visual.
 - `templates/`: ponto de partida e checklist para um novo simulador.
 
 ## Projetos atuais
@@ -15,7 +15,7 @@ Este repositório reúne simuladores didáticos 3D e os artefatos necessários p
 ## Começar um novo simulador
 
 1. Copie `templates/simulador/` para `projetos/<nome-do-simulador>/`.
-2. Preencha o propósito, os limites do modelo e a evidência de validação.
+2. Defina o primeiro ajuste a ensinar e siga o [fluxo mínimo de implementação](docs/arquitetura-base.md#fluxo-mínimo-do-agente-implementador), do protótipo à validação.
 3. Aplique os princípios de `docs/principios-de-simulacao.md` e os tokens de `docs/linguagem-visual.md`.
 4. Mantenha modelos, referências e ferramentas específicas dentro do próprio projeto.
 
